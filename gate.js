@@ -5,13 +5,14 @@ function E(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;"
 var step=+document.body.getAttribute("data-step"),g=new URLSearchParams(location.search).get("g"),d=GAMES[g];
 if(!d){location.replace("./");return;}
 var framed=false;try{framed=window.self!==window.top;}catch(e){framed=true;}
-try{if(!framed&&step>1&&!sessionStorage.getItem("sdx"+(step-1)+"_"+g)){location.replace("go-1.html?g="+g);return;}}catch(e){}
+function K(s,n){var h=n*131;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%1000003;return h.toString(36);}
+if(!framed&&step>1&&new URLSearchParams(location.search).get("k")!==K(g,step-1)){location.replace("go-1.html?g="+g);return;}
 document.title="Step "+step+" of 3 - "+d.n+" | SDX GAMES";
 var bars=document.querySelectorAll(".steps i");for(var k=0;k<bars.length;k++)if(k<step)bars[k].className="on";
 var c=document.getElementById("content"),a=document.getElementById("action");
 var head='<div class="head"><img src="'+E(d.i)+'" alt="" referrerpolicy="no-referrer"><div><h1>'+E(d.n)+'</h1><p>'+E(d.t)+'</p><p>by '+E(d.d)+'</p></div></div>';
 document.getElementById("backlink").href=g+".html";
-function nextBtn(label,to){a.innerHTML='<a class="download" id="nx" href="'+to+'?g='+g+'" rel="nofollow">'+label+'</a>';document.getElementById("nx").onclick=function(){try{sessionStorage.setItem("sdx"+step+"_"+g,"1");}catch(e){}};}
+function nextBtn(label,to){a.innerHTML='<a class="download" id="nx" href="'+to+'?g='+g+'&k='+K(g,step)+'" rel="nofollow">'+label+'</a>';}
 if(step===1){
 c.innerHTML='<p class="stp">STEP 1 OF 3</p>'+head+'<h2>About This Game</h2><p>'+E(d.a)+'</p>';
 nextBtn("CONTINUE TO STEP 2 →","go-2.html");
