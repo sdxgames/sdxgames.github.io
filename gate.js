@@ -4,7 +4,8 @@ function E(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;"
 (function(){
 var step=+document.body.getAttribute("data-step"),g=new URLSearchParams(location.search).get("g"),d=GAMES[g];
 if(!d){location.replace("./");return;}
-try{if(step>1&&!sessionStorage.getItem("sdx"+(step-1)+"_"+g)){location.replace("go-1.html?g="+g);return;}}catch(e){}
+var framed=false;try{framed=window.self!==window.top;}catch(e){framed=true;}
+try{if(!framed&&step>1&&!sessionStorage.getItem("sdx"+(step-1)+"_"+g)){location.replace("go-1.html?g="+g);return;}}catch(e){}
 document.title="Step "+step+" of 3 - "+d.n+" | SDX GAMES";
 var bars=document.querySelectorAll(".steps i");for(var k=0;k<bars.length;k++)if(k<step)bars[k].className="on";
 var c=document.getElementById("content"),a=document.getElementById("action");
