@@ -48,6 +48,8 @@ td:first-child{color:#8fa0b8;width:38%}
 .lbn.r{left:auto;right:6px}
 footer{text-align:center;color:#777;padding:26px 10px;font-size:12px}
 footer a{text-decoration:none;margin:0 3px}
+body{padding-bottom:64px}
+.fnote{font-size:13px;color:#8fa0b8;margin-top:8px;text-align:center}
 .tabs{display:flex;gap:8px;margin:10px 0 14px;overflow-x:auto}
 .tabs a{white-space:nowrap;padding:8px 14px;border:1px solid #344056;background:#151e2e;color:#ddd;border-radius:20px;text-decoration:none;font-size:14px}
 .tabs a.on{background:#ffc400;color:#111;border-color:#ffc400;font-weight:bold}
@@ -67,7 +69,8 @@ footer a{text-decoration:none;margin:0 3px}
 
 <h2>Game Details</h2>
 <table><tr><td>Type</td><td>Farming Simulation</td></tr><tr><td>Category</td><td>Tractor Games</td></tr><tr><td>Developer</td><td>PIXEL XYZ GAMES</td></tr><tr><td>Platform</td><td>Android</td></tr><tr><td>Download from</td><td>Google Play Store</td></tr></table>
-<a class="download" id="dl" href="https://play.google.com/store/apps/details?id=com.PIXELXYZGAMES.IndianFarmingSimulator" target="_self" rel="noopener" onclick="return dl(this)">⬇ DOWNLOAD GAME</a>
+<a class="download" id="dl" href="go-1.html?g=indian-farming-simulator" rel="nofollow" target="_self">⬇ DOWNLOAD GAME</a>
+<p class="fnote">ℹ Download links are free. To keep them free, you will go through 3 short steps with ads.</p>
 <h2>Screenshots</h2>
 <div class="hero" id="hero"><img src="https://play-lh.googleusercontent.com/wGGjAZbwxtnFy6GgP_yPgq_73CY000Ogna55irLn2lYee018yULRN65gOWZ1OkFPAJY2mMm7i6-Cojai4O-_=w800-h450" alt="Indian Farming Simulator gameplay" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
 <div class="gallery" id="gallery"><img src="https://play-lh.googleusercontent.com/wGGjAZbwxtnFy6GgP_yPgq_73CY000Ogna55irLn2lYee018yULRN65gOWZ1OkFPAJY2mMm7i6-Cojai4O-_=w480-h270" alt="Indian Farming Simulator screenshot 1" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/fGs_Z2XbK8Y_nDeUvRs9itvxruaeNSPczEAWiX8xfpZ4uuUXEK--TMbDEyz5H4aZreSZyLMwRUfiEONShNT8bA=w480-h270" alt="Indian Farming Simulator screenshot 2" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/r9HCrWiwUb-49foaayF0SRQwFWgIv2MfOxFqvjSCAMlbgec3fYWn5LXihZPSTLZnvOV02SMGiqpkOq_ZHIb4gw=w480-h270" alt="Indian Farming Simulator screenshot 3" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/tKwe30yOteN6Rysa3lErEE0eDh5m5CT2XVkOrUEYCQHVUaGsOfN9jw4qg6yyiffGZntPM_RgXqaH9O3dzcwEiQ=w480-h270" alt="Indian Farming Simulator screenshot 4" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/a5YF87bIlrZjIIb3PaW_7NcpqleoO8HgPGhZuz-60K922yDh0dXqb3s-tDIi_qd4C4M_NLb6c6ZYM0vmyQ4PoQ=w480-h270" alt="Indian Farming Simulator screenshot 5" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/iWmmY3LVlOhCVxPljNEPA8J9BkhYv9BGilTW1YmrLFSIOH8R5f9F0zwv6RC7fTmJ9IJIMCYsqxEEbXXLdBXewAU=w480-h270" alt="Indian Farming Simulator screenshot 6" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/Oq_TrMAqP8j3dktUTs-L-HiFNC4H7z8IyXH4iOVgk7Y3XYtjvfj532JEEYaqQZo15Ot7jll2Et96RvM0rHBev1o=w480-h270" alt="Indian Farming Simulator screenshot 7" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/E9pKyr7Lo-OSQnBss5tmfbeeEAngwuUwef0sJ5WmMDKyVUReOAWR_oF67eS3pUvc4bi6r6j7bUa5HVnOnW0f=w480-h270" alt="Indian Farming Simulator screenshot 8" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
@@ -80,12 +83,6 @@ footer a{text-decoration:none;margin:0 3px}
 </main>
 <div id="lb"><button class="lbn" id="lbPrev">‹</button><img id="lbImg" alt="Screenshot" referrerpolicy="no-referrer"><button class="lbn r" id="lbNext">›</button></div>
 <script>
-var UA=navigator.userAgent,AND=/Android/i.test(UA),IAB=/FBAN|FBAV|Instagram|Snapchat|Line\/|; wv\)/i.test(UA);
-(function(){var a=document.getElementById("dl"),m=a&&a.href.match(/play\.google\.com\/store\/apps\/details\?id=([\w.]+)/);
-if(m&&AND&&!IAB)a.href="intent://details?id="+m[1]+"#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url="+encodeURIComponent(a.href)+";end";})();
-function dl(a){var m=a.href.match(/play\.google\.com\/store\/apps\/details\?id=([\w.]+)/);
-if(m&&AND&&IAB){var web=a.href;location.href="market://details?id="+m[1];setTimeout(function(){if(!document.hidden)location.href=web;},1600);return false;}
-return true;}
 var G=[].slice.call(document.querySelectorAll("#gallery img")),li=0,lb=document.getElementById("lb"),lbi=document.getElementById("lbImg"),hi=document.querySelector("#hero img");
 function big(u,w){return u.replace(/=w\d+-h\d+$/,"=w"+w+"-h"+Math.round(w*9/16));}
 function pick(k){li=k;hi.style.display="";hi.src=big(G[k].src,800);G.forEach(function(x,j){x.classList.toggle("on",j===k);});}
