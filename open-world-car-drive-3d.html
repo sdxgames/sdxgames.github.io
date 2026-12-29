@@ -87,10 +87,12 @@ body{padding-bottom:64px}
 var slug="owcd",name="Open World Car Drive 3D",box=document.getElementById("shots"),gal=document.getElementById("gallery"),hero=document.querySelector("#hero img"),lb=document.getElementById("lb"),lbi=document.getElementById("lbImg"),li=0,EXT=["jpg","png","jpeg","webp"];
 function list(){return [].slice.call(gal.querySelectorAll("img.ok"));}
 function pick(im){hero.src=im.src;list().forEach(function(x){x.classList.toggle("on",x===im);});li=list().indexOf(im);}
+var picked=false;
+function first(){var f=gal.firstElementChild;if(!picked&&f&&f.classList.contains("ok"))pick(f);}
 function add(n){var im=document.createElement("img"),e=0;im.alt=name+" screenshot "+n;im.style.display="none";
-im.onload=function(){im.className="ok";im.style.display="";box.style.display="";if(!gal.querySelector("img.on"))pick(list()[0]);};
-im.onerror=function(){if(++e<EXT.length)im.src=slug+n+"."+EXT[e];else im.remove();};
-im.onclick=function(){pick(im);};gal.appendChild(im);im.src=slug+n+"."+EXT[0];}
+im.onload=function(){im.className="ok";im.style.display="";box.style.display="";first();};
+im.onerror=function(){if(++e<EXT.length)im.src=slug+n+"."+EXT[e];else{im.remove();first();}};
+im.onclick=function(){picked=true;pick(im);};gal.appendChild(im);im.src=slug+n+"."+EXT[0];}
 for(var n=1;n<=10;n++)add(n);
 function show(){var L=list();li=(li+L.length)%L.length;lbi.src=L[li].src;lb.style.display="flex";}
 document.getElementById("hero").onclick=show;
