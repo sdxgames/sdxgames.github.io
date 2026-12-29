@@ -1,10 +1,13 @@
 (function(){
-var els=[].slice.call(document.querySelectorAll("[data-apk]"));if(!els.length)return;
-var KEY="sdxdl";
-function show(t){els.forEach(function(e){var n=t[e.getAttribute("data-apk")];if(n!==undefined){e.textContent=" • "+n.toLocaleString("en-IN")+" downloads";e.style.display="inline";}});}
-var old=null;try{old=JSON.parse(localStorage.getItem(KEY));}catch(e){}
-if(old){show(old.t);if(Date.now()-old.at<600000)return;}
-fetch("https://api.github.com/repos/sdxgames/sdxgames.github.io/releases?per_page=100").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(rel){
-var t={};rel.forEach(function(x){if(!x.draft)x.assets.forEach(function(a){t[a.name]=(t[a.name]||0)+a.download_count;});});
-show(t);try{localStorage.setItem(KEY,JSON.stringify({at:Date.now(),t:t}));}catch(e){}}).catch(function(){});
+// Purana count yahan jod sakte ho:
+var OLD={"bvs3d.apk":0,"owcd.apk":0};
+var API="https://abacus.jasoncameron.dev/",NS="/sdxgames.github.io/";
+[].slice.call(document.querySelectorAll("[data-apk]")).forEach(function(el){
+var apk=el.getAttribute("data-apk"),key=apk.replace(".apk","");
+function show(v){el.textContent=" • "+(v+(OLD[apk]||0)).toLocaleString("en-IN")+" downloads";el.style.display="inline";}
+function call(op){return fetch(API+op+NS+key,{keepalive:true,cache:"no-store"}).then(function(r){if(r.status===404)return{value:0};if(!r.ok)throw 0;return r.json();}).then(function(d){show(d.value);}).catch(function(){});}
+call("get");
+var btn=document.getElementById("dl");
+if(btn)btn.addEventListener("click",function(){var f="sdxclick-"+key;try{if(localStorage.getItem(f))return;localStorage.setItem(f,"1");}catch(e){}call("hit");});
+});
 })();
