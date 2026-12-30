@@ -9,7 +9,7 @@ c=c.replace(/(^|[;{\s"])color\s*:\s*(#[0-9a-f]{3,6}|white)\b/gi,function(m,p,v){
 return c.replace(/#[0-9a-f]{6}\b/gi,function(v){return MAP[v.toLowerCase()]||v;});}
 function paint(){
 [].forEach.call(document.querySelectorAll("style"),function(s){if(s.orig===undefined)s.orig=s.textContent;s.textContent=mode==="light"?light(s.orig):s.orig;});
-[].forEach.call(document.querySelectorAll("[style]"),function(e){if(e.id==="lb"||e.closest("#sdxmenu"))return;var o=e.getAttribute("data-o");
+[].forEach.call(document.querySelectorAll("[style]"),function(e){if(e.closest("#lb")||e.closest("#sdxmenu"))return;var o=e.getAttribute("data-o");
 if(mode==="light"){if(o===null){o=e.getAttribute("style");e.setAttribute("data-o",o);e.setAttribute("style",light(o));}}
 else if(o!==null){e.setAttribute("style",o);e.removeAttribute("data-o");}});
 root.setAttribute("data-theme",mode);root.style.colorScheme=mode;
