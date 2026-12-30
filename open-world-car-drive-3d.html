@@ -56,48 +56,50 @@ body{padding-bottom:64px}
 .support{margin:26px 0 0;padding:14px 16px;border:1px solid #ffc400;border-radius:12px;background:#111827;color:#ddd;font-size:14px;line-height:1.7;text-align:center}
 .next{display:block;text-align:center;text-decoration:none;padding:11px;border:1px solid #ffc400;color:#ffc400;border-radius:6px;font-weight:bold;margin-top:18px}
 </style>
+<style>
+.ps{max-width:640px;margin:0 auto;padding:16px;font-family:Roboto,system-ui,sans-serif;text-align:left}
+.ps h1{font-size:23px;margin:0 0 6px;color:#ffffff;text-align:left}.ps h2{font-size:18px;color:#ffffff;margin:26px 0 10px}
+.ps p,.ps li,.ps td{color:#8fa0b8;font-size:14px;line-height:1.6}
+.top{display:flex;gap:16px;align-items:center}.top img{width:92px;height:92px;border-radius:20px;object-fit:cover}
+.ps .dev{color:#ffc400;font-weight:600;margin:0}
+.stats{display:flex;margin:18px 0;text-align:center}.stats>div{flex:1;border-left:1px solid #283448}.stats>div:first-child{border:0}
+.stats b{display:block;font-size:15px}.stats small{color:#8fa0b8;font-size:12px}
+.btns{display:flex;gap:12px}.btns a{flex:1;text-align:center;padding:13px 6px;border-radius:30px;font-weight:700;text-decoration:none}
+.btns .view{background:#151e2e;color:#ffc400}.btns .get{background:#ffc400;color:#111}
+.strip{display:flex;gap:10px;overflow-x:auto;overflow-anchor:none;margin-top:18px}.strip img{height:190px;border-radius:14px;flex:none;cursor:pointer}
+.tags span{display:inline-block;background:#151e2e;border-radius:20px;padding:7px 14px;margin:0 6px 6px 0;font-size:13px;color:#ffffff}
+.ps table{width:100%;border-collapse:collapse}.ps td{padding:9px 0;border-bottom:1px solid #283448;background:none}.ps td+td{text-align:right;color:#ffffff}
+.ps .rel a{display:block;padding:11px 0;color:#ffc400;background:none;border:0}
+</style>
+<script src="theme.js"></script>
 </head>
 <body>
 <header><a href="./">SDX<span>.GAMES</span></a></header>
-<main>
-<nav class="crumb"><a href="./">Home</a> › Open World Car Drive 3D</nav>
-<div class="tabs"><a href="open-world-car-drive-3d.html" class="on">Overview</a><a href="open-world-car-drive-3d-features.html">Features</a><a href="open-world-car-drive-3d-download.html">Download</a></div>
-
-<div class="head"><img src="open-world-car-drive-3d-icon.jpg" alt="Open World Car Drive 3D icon" referrerpolicy="no-referrer"><div><h1>Open World Car Drive 3D</h1><p>Open World Simulator • Car Game</p><p>by SDX GAMES<span data-apk="owcd.apk" style="display:none"></span></p></div></div>
-<h2>About This Game</h2>
-<p>Drive freely in a 3D open world with many vehicles, including Thar, Dzire, Wagon R, Thar Roxx, Scorpio N, Scorpio S11, Sidhu Thar, Fronx, Grand Vitara and Jimny, along with tractors and more.</p>
-
-<h2>Game Details</h2>
-<table><tr><td>Type</td><td>Open World Simulator</td></tr><tr><td>Category</td><td>Car Games</td></tr><tr><td>Developer</td><td>Aman Anjana</td></tr><tr><td>Platform</td><td>Android</td></tr><tr><td>Download from</td><td>SDX GAMES (direct APK)</td></tr></table>
-<a class="download" id="dl" href="https://github.com/sdxgames/sdxgames.github.io/releases/latest/download/owcd.apk" rel="nofollow">⬇ DOWNLOAD GAME</a>
-<p class="fnote">ℹ Free direct APK download from SDX GAMES.</p>
-<div id="shots" style="display:none"><h2>Screenshots</h2>
-<div class="hero" id="hero"><img alt="Open World Car Drive 3D gameplay"></div>
-<div class="gallery" id="gallery"></div></div>
-<a class="next" href="open-world-car-drive-3d-features.html">Next: Features &amp; Gameplay →</a>
-
-<h2>More Car Games</h2>
-<div class="rel"><a href="indian-vehicles-simulator-3d.html">Indian Vehicles Simulator 3D <span style="color:#8fa0b8;font-size:13px">· Driving Simulator</span></a><a href="indian-ultimate-simulator-3d.html">Indian Ultimate Simulator 3D <span style="color:#8fa0b8;font-size:13px">· Open World Simulator</span></a><a href="indian-desi-life-simulator-3d.html">Indian Desi Life Simulator 3D <span style="color:#8fa0b8;font-size:13px">· Village Life Simulation</span></a></div>
-<a class="back" href="./">← Back to Games</a>
-<div class="support">💛 SDX GAMES is free to use. Ads help us cover the running costs and keep this website free for everyone. Thank you for your support!</div>
+<main class="ps">
+<div class="top"><img src="open-world-car-drive-3d-icon.jpg" alt="Open World Car Drive 3D icon"><div><h1>Open World Car Drive 3D</h1><p class="dev">SDX GAMES</p></div></div>
+<div class="stats"><div><b><span data-apk="owcd.apk" data-num>–</span></b><small>Downloads</small></div><div><b>26 MB</b><small>Size</small></div><div><b>Android</b><small>Platform</small></div></div>
+<div class="btns"><a class="view" href="#details">View Details</a><a class="get" id="dl" href="https://github.com/sdxgames/sdxgames.github.io/releases/latest/download/owcd.apk" rel="nofollow">Download</a></div>
+<div class="strip" id="gallery" style="display:none"></div>
+<h2 id="details">About this game</h2><p>Drive freely in a 3D open world with many vehicles, including Thar, Dzire, Wagon R, Thar Roxx, Scorpio N, Scorpio S11, Sidhu Thar, Fronx, Grand Vitara and Jimny, along with tractors and more.</p>
+<div class="tags"><span>Open World Simulator</span><span>3D</span><span>Car Games</span></div>
+<h2>Features</h2><ul><li>3D open world driving.</li><li>Cars and SUVs: Thar, Dzire, Wagon R, Thar Roxx, Scorpio N, Scorpio S11, Sidhu Thar, Fronx, Grand Vitara and Jimny.</li><li>Tractors and many more vehicles.</li></ul>
+<h2>Game Details</h2><table><tr><td>Type</td><td>Open World Simulator</td></tr><tr><td>Category</td><td>Car Games</td></tr><tr><td>Developer</td><td>Aman Anjana</td></tr><tr><td>Platform</td><td>Android</td></tr><tr><td>Download from</td><td>SDX GAMES (direct APK)</td></tr><tr><td>Size</td><td>26 MB</td></tr></table>
+<p>Read our <a href="install-android-games-safely.html">safe install tips</a>.</p>
+<h2>More Car Games</h2><div class="rel"><a href="indian-vehicles-simulator-3d.html">Indian Vehicles Simulator 3D <span style="color:#8fa0b8;font-size:13px">· Driving Simulator</span></a><a href="indian-ultimate-simulator-3d.html">Indian Ultimate Simulator 3D <span style="color:#8fa0b8;font-size:13px">· Open World Simulator</span></a><a href="indian-desi-life-simulator-3d.html">Indian Desi Life Simulator 3D <span style="color:#8fa0b8;font-size:13px">· Village Life Simulation</span></a></div>
+<p><a href="./">← Back to Games</a></p>
 </main>
 <div id="lb"><button class="lbn" id="lbPrev">‹</button><img id="lbImg" alt="Screenshot" referrerpolicy="no-referrer"><button class="lbn r" id="lbNext">›</button></div>
 <script>
 (function(){
-var slug="owcd",name="Open World Car Drive 3D",box=document.getElementById("shots"),gal=document.getElementById("gallery"),hero=document.querySelector("#hero img"),lb=document.getElementById("lb"),lbi=document.getElementById("lbImg"),li=0,EXT=["jpg","png","jpeg","webp"];
+var gal=document.getElementById("gallery"),lb=document.getElementById("lb"),lbi=document.getElementById("lbImg"),li=0,touched=false,EXT=["jpg","png","jpeg","webp"];
+gal.addEventListener("touchstart",function(){touched=true;},{passive:true});
 function list(){return [].slice.call(gal.querySelectorAll("img.ok"));}
-function pick(im){hero.src=im.src;list().forEach(function(x){x.classList.toggle("on",x===im);});li=list().indexOf(im);}
-var picked=false,touched=false;
-gal.style.overflowAnchor="none";
-["touchstart","pointerdown","wheel"].forEach(function(t){gal.addEventListener(t,function(){touched=true;},{passive:true});});
-function first(){var f=gal.firstElementChild;if(!picked&&f&&f.classList.contains("ok"))pick(f);}
-function add(n){var im=document.createElement("img"),e=0;im.alt=name+" screenshot "+n;im.style.display="none";
-im.onload=function(){im.className="ok";im.style.display="";box.style.display="";if(!touched)gal.scrollLeft=0;first();};
-im.onerror=function(){if(++e<EXT.length)im.src=slug+n+"."+EXT[e];else{im.remove();first();}};
-im.onclick=function(){picked=true;pick(im);};gal.appendChild(im);im.src=slug+n+"."+EXT[0];}
-for(var n=1;n<=10;n++)add(n);
 function show(){var L=list();li=(li+L.length)%L.length;lbi.src=L[li].src;lb.style.display="flex";}
-document.getElementById("hero").onclick=show;
+function add(n){var im=document.createElement("img"),e=0;im.alt="Screenshot "+n;im.style.display="none";
+im.onload=function(){im.className="ok";im.style.display="";gal.style.display="flex";if(!touched)gal.scrollLeft=0;};
+im.onerror=function(){if(++e<EXT.length)im.src="owcd"+n+"."+EXT[e];else im.remove();};
+im.onclick=function(){li=list().indexOf(im);show();};gal.appendChild(im);im.src="owcd"+n+"."+EXT[0];}
+for(var n=1;n<=10;n++)add(n);
 document.getElementById("lbPrev").onclick=function(e){e.stopPropagation();li--;show();};
 document.getElementById("lbNext").onclick=function(e){e.stopPropagation();li++;show();};
 lb.onclick=function(){lb.style.display="none";};

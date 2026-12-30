@@ -63,23 +63,15 @@ body{padding-bottom:64px}
 .support{margin:26px 0 0;padding:14px 16px;border:1px solid #ffc400;border-radius:12px;background:#111827;color:#ddd;font-size:14px;line-height:1.7;text-align:center}
 .next{display:block;text-align:center;text-decoration:none;padding:11px;border:1px solid #ffc400;color:#ffc400;border-radius:6px;font-weight:bold;margin-top:18px}
 </style>
+<script src="theme.js"></script>
 </head>
 <body>
 <header>
 <div class="logo">SDX<span>.GAMES</span></div>
 </header>
-<section class="hero" id="home">
-<h1>SDX GAMES</h1>
-<p>Welcome to SDX Games<br>Discover Indian Car Driving and Tractor Simulator Games!</p>
-<div class="stats">
-<div><h2>10+</h2><p>Games</p></div>
-<div><h2>100%</h2><p>Entertainment</p></div>
-<div><h2>FREE</h2><p>Access</p></div>
-</div>
-</section>
 <main class="container" id="gameSection">
 
-<h2 class="heading">Choose a <span>Game</span></h2>
+<h1 class="heading">Choose a <span>Game</span></h1>
 <input class="search" id="search" placeholder="Search your favourite game..." oninput="filterGames()">
 <div class="filters">
 <button class="active" onclick="setCategory('All',this)">All Games</button>
@@ -121,6 +113,13 @@ var cat="All";
 function imgFail(el){var d=document.createElement("div");d.className="ph";d.textContent="🎮";el.replaceWith(d);}
 function filterGames(){var q=document.getElementById("search").value.toLowerCase(),n=0;document.querySelectorAll(".card").forEach(function(c){var ok=c.dataset.name.indexOf(q)>-1&&(cat==="All"||c.dataset.cat===cat);c.style.display=ok?"":"none";if(ok)n++;});document.getElementById("none").style.display=n?"none":"block";}
 function setCategory(c,b){cat=c;document.querySelectorAll(".filters button").forEach(function(x){x.classList.remove("active")});b.classList.add("active");filterGames();}
+</script>
+<script>
+window.addEventListener("load",function(){
+var EXT=["jpg","png","jpeg","webp"];window.sdxPre=[];
+["bvs3d","owcd"].forEach(function(g){for(var n=1;n<=10;n++)(function(n){var im=new Image(),e=0;
+im.onerror=function(){if(++e<EXT.length)im.src=g+n+"."+EXT[e];};im.src=g+n+"."+EXT[0];window.sdxPre.push(im);})(n);});
+});
 </script>
 </body>
 </html>
