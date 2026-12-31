@@ -119,8 +119,7 @@ function setCategory(c,b){cat=c;document.querySelectorAll(".filters button").for
 (function(){
 function start(){
 var EXT=["jpg","png","jpeg","webp"];window.sdxPre=[];
-["bvs3d","owcd","mih"].forEach(function(g){for(var n=1;n<=10;n++)(function(n){var im=new Image(),e=0;
-im.onerror=function(){if(++e<EXT.length)im.src=g+n+"."+EXT[e];};im.src=g+n+"."+EXT[0];window.sdxPre.push(im);})(n);});
+["bvs3d","owcd","mih"].forEach(function(g){for(var n=1;n<=10;n++)EXT.forEach(function(x){var im=new Image();im.src=g+n+"."+x;window.sdxPre.push(im);});});
 }
 start();
 // purana save system band

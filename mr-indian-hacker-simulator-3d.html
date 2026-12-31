@@ -100,10 +100,12 @@ var gal=document.getElementById("gallery"),lb=document.getElementById("lb"),lbi=
 gal.addEventListener("touchstart",function(){touched=true;},{passive:true});
 function list(){return [].slice.call(gal.querySelectorAll("img.ok"));}
 function show(){var L=list();li=(li+L.length)%L.length;lbi.src=L[li].src;lb.style.display="flex";}
-function add(n){var im=document.createElement("img"),e=0;im.alt="Screenshot "+n;im.style.display="none";
+function add(n){var im=document.createElement("img"),done=false,bad=0;im.alt="Screenshot "+n;im.style.display="none";
 im.onload=function(){im.className="ok";im.style.display="";gal.style.display="flex";if(!touched)gal.scrollLeft=0;};
-im.onerror=function(){if(++e<EXT.length)im.src="mih"+n+"."+EXT[e];else im.remove();};
-im.onclick=function(){li=list().indexOf(im);show();};gal.appendChild(im);im.src="mih"+n+"."+EXT[0];}
+im.onclick=function(){li=list().indexOf(im);show();};gal.appendChild(im);
+EXT.forEach(function(x){var p=new Image();if(n<3)p.fetchPriority="high";
+p.onload=function(){if(!done){done=true;im.src=p.src;}};
+p.onerror=function(){if(++bad===EXT.length)im.remove();};p.src="mih"+n+"."+x;});}
 for(var n=1;n<=10;n++)add(n);
 document.getElementById("lbPrev").onclick=function(e){e.stopPropagation();li--;show();};
 document.getElementById("lbNext").onclick=function(e){e.stopPropagation();li++;show();};
