@@ -116,11 +116,17 @@ function filterGames(){var q=document.getElementById("search").value.toLowerCase
 function setCategory(c,b){cat=c;document.querySelectorAll(".filters button").forEach(function(x){x.classList.remove("active")});b.classList.add("active");filterGames();}
 </script>
 <script>
-window.addEventListener("load",function(){
+(function(){
+function start(){
 var EXT=["jpg","png","jpeg","webp"];window.sdxPre=[];
 ["bvs3d","owcd","mih"].forEach(function(g){for(var n=1;n<=10;n++)(function(n){var im=new Image(),e=0;
 im.onerror=function(){if(++e<EXT.length)im.src=g+n+"."+EXT[e];};im.src=g+n+"."+EXT[0];window.sdxPre.push(im);})(n);});
-});
+}
+start();
+// purana save system band
+if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister();});}).catch(function(){});
+if(window.caches)caches.delete("sdx-shots-v1").catch(function(){});
+})();
 </script>
 </body>
 </html>
